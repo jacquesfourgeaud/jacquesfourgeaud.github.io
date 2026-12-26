@@ -41,3 +41,9 @@ footer .copy{font-size:.8rem;margin:.4rem 0 0}
 @media (max-width:760px){.wrap{grid-template-columns:1fr;gap:1.5rem}.masthead .inner{gap:1rem}.masthead nav a{margin-right:.9rem}}
 @media (max-width:700px){.masthead{position:static}.masthead .inner{flex-wrap:wrap;height:auto;padding:.7rem 1rem;gap:.2rem 1rem}.masthead .site-title{width:100%}.masthead nav a{margin-right:1rem;font-size:.95rem}main{min-width:0;overflow-wrap:anywhere}}
 .sidebar h2 a{color:inherit;text-decoration:none}.sidebar h2 a:hover{text-decoration:underline}
+.toc{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:1rem 0 1.4rem;font-size:.95rem}
+.callout{background:#f6f8f9;border-left:3px solid var(--link);padding:1rem 1.2rem;margin:1.2rem 0 1.8rem}
+.callout ul{margin:.4rem 0 .8rem}
+.form-link{font-weight:600}
+p.ref{font-size:.9rem;color:var(--muted)}
+main h2[id]{scroll-margin-top:80px;border-top:1px solid var(--rule);padding-top:1.6rem}
